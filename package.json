@@ -1,0 +1,12 @@
+{
+  "name": "consulta-cnpj-academico",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ambiente de desenvolvimento do protótipo acadêmico de consulta de CNPJ",
+  "scripts": {
+    "test": "node --test tests/ambiente.test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
