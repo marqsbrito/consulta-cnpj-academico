@@ -1,0 +1,25 @@
+# DIRPAP - arquivos que nao devem ser enviados ao GitHub
+
+# Arquivos gerados automaticamente pelo Maven
+target/
+*.class
+
+# Certidoes usadas nos testes (podem conter dados pessoais)
+certidoes/
+certidao_real.pdf
+
+# Certificados, chaves privadas e senhas locais
+certs/
+*.p12
+*.pfx
+*.key
+.env
+.env.*
+
+# Configuracoes locais do editor
+.vscode/
+.idea/
+
+# Arquivos temporarios
+*.log
+*.tmp
